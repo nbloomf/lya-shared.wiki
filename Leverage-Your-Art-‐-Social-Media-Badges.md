@@ -1,5 +1,7 @@
 Welcome to the lya-shared wiki!
 
+[link text](files/images/badges/Ive_Enrolled_1_Square.png)
+
 [[/images/badges/Ive_Enrolled_1_Square.png|Square 1]]
 
 [[/images/badges/Ive_Enrolled_1_Story.png|Story 1]]
